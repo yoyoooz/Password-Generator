@@ -3,7 +3,7 @@
 A modern and interactive **Password Generator** built using **HTML, CSS, and JavaScript**.  
 Users can generate strong passwords with customizable options including length, uppercase, lowercase, numbers, and symbols.
 
-🌐 **Live Demo:** [View here](https://yoyoooz.github.io/News-homepage/)  
+🌐 **Live Demo:** [View here](https://yoyoooz.github.io/Password-Generator/)  
 
 ---
 
